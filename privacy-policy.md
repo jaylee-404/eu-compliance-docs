@@ -164,6 +164,6 @@ We may update this Privacy Policy from time to time. We will revise the "Last up
 
 ## 14. Contact
 
-**Email:** support@fanpail.com
+**Email:** lilee501@gmail.com
 
 Please use the same address shown in our Shopify App Store listing support section.
